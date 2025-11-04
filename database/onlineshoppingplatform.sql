@@ -1,0 +1,2 @@
+-- Add your exported SQL schema here
+-- Example: CREATE DATABASE onlineshoppingplatform;

@@ -1,0 +1,1 @@
+// auth.js - Authentication routes placeholder
